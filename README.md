@@ -66,3 +66,21 @@ This project follows:
 - Incremental development
 - Automated testing
 - Version-controlled technical documentation
+
+## Learning Documentation
+
+ContractGuard is developed through a structured, project-based
+C# and .NET curriculum.
+
+The educational material covers programming fundamentals,
+application development, software architecture, testing,
+security, and production engineering.
+
+See the [Learning Curriculum](docs/learning/README.md) for
+the complete curriculum index.
+
+## License
+
+ContractGuard is licensed under the MIT License.
+
+See [LICENSE](LICENSE) for details.
