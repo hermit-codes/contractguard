@@ -480,3 +480,24 @@ $RECYCLE.BIN/
 
 # Vim temporary swap files
 *.swp
+
+# ========================================
+# CONTRACTGUARD
+# ========================================
+
+# Local application data
+/data/
+
+# Generated artifacts
+/artifacts/
+
+# Local environment configuration
+.env
+.env.*
+!.env.example
+
+# Local application settings
+appsettings.Local.json
+
+# Local logs
+/logs/
